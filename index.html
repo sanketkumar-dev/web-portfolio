@@ -1,0 +1,82 @@
+<!-- Portfolio page: header, navigation, About, Skills, 3 project cards and a contact form. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanket Kumar | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/profile.jpg" alt="Photo of Sanket Kumar">
+    <h1>Sanket Kumar</h1>
+    <p>Diploma CSE student and web developer</p>
+    <button id="theme" type="button">Dark mode</button>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a second-year Computer Science diploma student at Government Polytechnic Purnea. I enjoy building websites and small Python projects.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS and JavaScript</li>
+      <li>Python and C</li>
+      <li>Git and GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article>
+        <h3>Smart Mess System</h3>
+        <p>Face recognition attendance for a hostel mess.</p>
+        <a href="https://github.com/sanketkumar-dev/smart-mess">View code</a>
+      </article>
+      <article>
+        <h3>VerifAI</h3>
+        <p>A hackathon project to check suspicious news.</p>
+        <a href="https://github.com/sanketkumar-dev/verifAI">View code</a>
+      </article>
+      <article>
+        <h3>PVTTSpace</h3>
+        <p>A personal productivity platform.</p>
+        <a href="https://github.com/sanketkumar-dev/pvttspace">View code</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="form" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name">
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <label for="message">Message</label>
+      <textarea id="message" rows="4"></textarea>
+      <p id="status"></p>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Sanket Kumar</p>
+  </footer>
+
+  <button id="top" type="button">Back to top</button>
+  <script src="script.js"></script>
+</body>
+</html>
